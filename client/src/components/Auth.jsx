@@ -32,7 +32,7 @@ const Auth = ({ onLogin }) => {
 
     try {
       const { data } = await axios.post(
-  `http://localhost:5000${endpoint}`,
+     `https://chatify-backend-nlxt.onrender.com${endpoint}`,
   formData
 );
 
